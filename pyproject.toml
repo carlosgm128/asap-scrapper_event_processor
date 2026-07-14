@@ -1,0 +1,10 @@
+[project]
+name = "scrapping-service"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "kafka-python>=3.0.8",
+    "playwright>=1.61.0",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+]

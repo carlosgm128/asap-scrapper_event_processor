@@ -1,0 +1,8 @@
+services:
+  kafka_cluster:
+    image: apache/kafka
+    container_name: kafka_cluster_for_processs
+    ports:
+      - "9092:9092"
+
+#    command: ["/opt/kafka/bin/kafka-cluster.sh", "cluster-id", "--bootstrap-server" , ":9092"]

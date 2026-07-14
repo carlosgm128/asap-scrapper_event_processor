@@ -1,0 +1,21 @@
+FROM python:3.14-slim
+LABEL authors="garca4z"
+
+RUN apt-get update && apt-get install -y \
+    wget \
+    gnupg \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+RUN playwright install --with-deps
+
+COPY . .
+
+CMD ["python", "main.py"]
