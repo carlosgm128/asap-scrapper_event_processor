@@ -1,8 +1,7 @@
 from kafka import KafkaConsumer
 from dotenv import load_dotenv
-from model.EventExecutorABC import EventExecutorABC
+from model import EventCollectorExecutor
 from model.Event import Event
-from processors import scrap_ashly_board
 
 print("application started")
 load_dotenv()

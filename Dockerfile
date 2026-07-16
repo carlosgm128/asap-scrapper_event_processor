@@ -9,10 +9,11 @@ RUN apt-get update && apt-get install -y \
 
 WORKDIR /app
 
+COPY pyproject.toml .
 
-COPY requirements.txt .
+RUN pip install uv
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN uv pip install -r pyproject.toml --system
 
 RUN playwright install --with-deps
 

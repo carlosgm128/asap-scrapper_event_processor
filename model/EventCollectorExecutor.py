@@ -1,7 +1,7 @@
 from collections.abc import Callable
 
-import EventExecutorABC
-import Event
+from model import EventExecutorABC
+from model import Event
 
 class EventCollectorExecutor:
     @staticmethod
